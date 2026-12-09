@@ -13,6 +13,66 @@ Night lighting &middot; rain and reflections &middot; true-scale track monitor &
   <a href="https://github.com/piscongentine/orts-india/releases"><img src="https://img.shields.io/github/downloads/piscongentine/orts-india/total?style=for-the-badge&color=0A8CFF" alt="Downloads"></a>
 </p>
 
+<p align="center"><img src="docs/img/winter-banner.svg" width="900" alt="Winter Special: snow falling, an aurora over the hills, a WAP-7 with a sparking pantograph pulling its train past a snowman, a cottage and a Christmas tree"></p>
+
+## &#10052; Winter Special updates &mdash; 0.009DI
+
+<p align="center"><img src="docs/img/winter-night-fog-wap7.jpg" width="900" alt="In-game view of winter: a chilling night in thick fog at Hajipur Jn from the cab of a sparking WAP-7"></p>
+<p align="center"><sub><b>In-game view of winter</b> &mdash; a chilling foggy night at Hajipur Jn from the cab of a sparking WAP-7. Platform lamps glow through the fog and the line ahead melts into the dark.</sub></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**&#127787;&#65039; Fog that feels real**
+- Thick by day and night, with lights glowing through it
+- Platform lamps light the fog around them; signals show as coloured glows before you see the mast
+- The headlight glares into the fog just ahead
+- Dawn mist on clear winter and spring mornings
+- **Fog** is now a weather choice in the launcher
+
+</td>
+<td width="50%" valign="top">
+
+**&#9889; Thunder and light**
+- Thunder cut from a real recording: cracks, rumbles, distant thunder and long rolls
+- Storms come in cells with random gaps; **Ctrl+Alt+T** turns them off
+- Soft shadows instead of pixel steps (Original / Soft / Ultra soft)
+- Signals glow softly by day too
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**&#127876; A Christmas launcher**
+- Snow falls, Christmas lights twinkle and icicles hang under the header
+- A Santa hat on the logo, a snowman and a decorated tree
+- A little WAP-7 train runs through the snowy scene
+- The &#10052; button stops the movement; Options lets you keep the classic look
+- Shows from 1 December to 6 January
+
+</td>
+<td width="50%" valign="top">
+
+**&#128642; Driving**
+- Cruise hold (**Ctrl+Shift+C**, or Cruise in F1)
+- Smarter F4 / Shift+F4: reversals, coupling, track changes ahead
+- Smoother running, with no stutter after a slow frame
+- The new Ctrl+9 **ORTS INDIA Route Map**
+- Shunting and driver notes in timetables
+- Saves can be repaired
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/piscongentine/orts-india/releases/tag/0.009DI"><img src="https://img.shields.io/badge/%E2%9D%84%20Winter%20Special-0.009DI%20release%20notes-84CEFF?style=for-the-badge" alt="0.009DI release notes"></a></p>
+
+> **Already on an older version?** Open the launcher and press **Update now**: one download takes you straight to 0.009DI, even from 0.006D or 0.007D.
+
+---
+
 <p align="center"><img src="docs/img/highlights.svg" width="900" alt="Realism, speed and memory, safe to install, night grey-out fixed, tools built in, custom windows"></p>
 
 ![Loading a route in ORTS INDIA](docs/img/loading.jpg)
