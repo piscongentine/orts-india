@@ -96,9 +96,12 @@ Night lighting &middot; rain and reflections &middot; true-scale track monitor &
 |---|---|---|
 | **Windows** | 10 or 11, 64-bit | 11, 64-bit |
 | **.NET Framework** | 4.8 (built into Windows 10/11) | 4.8 |
-| **Memory** | 4 GB | 8 GB or more for big routes |
-| **Graphics** | DirectX 11 graphics card | Dedicated GPU with a current driver |
-| **Disk** | about 350 MB, plus your routes | SSD |
+| **Processor** | 4 cores, such as an Intel Core i3 or i5 (8th generation) | Core i5 (11th generation) or newer |
+| **Memory** | 8 GB | 16 GB for big routes |
+| **Graphics** | Built-in Intel UHD Graphics, on the **Low** device profile | Graphics card with 4 GB or more and a current driver |
+| **Disk** | 15 GB free (the texture cache can grow to 10 GB), plus your routes | SSD |
+
+> **Laptop without a graphics card?** It works on Low settings: **Options &rarr; Optimization &rarr; Device profile &rarr; Low**, with a 1366 &times; 768 window or screen resolution, and the charger plugged in. Measured with 0.015DI on Intel UHD Graphics at 1366 &times; 768: about 44 fps at Howrah by day, 26 in thick fog, 28 in a busy activity and 73 on the open line. The processor models above are estimates; laptops with a Celeron, Pentium or Atom, or with 4 GB of memory, are not recommended.
 
 ---
 
